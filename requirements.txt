@@ -1,0 +1,9 @@
+fjell-core @ git+https://github.com/fjellgrunn/python-core@a52f559c3d45a30109ca53cae544a382e5309e34
+fjell-types @ git+https://github.com/fjellgrunn/python-types@deb16285d7f57ea5e4dc99bd98cae6e60ede4511
+fjell-schema @ git+https://github.com/fjellgrunn/python-schema@753e07854c97d16976d61db24fa3259d154c6f74
+fjell-store-codec @ git+https://github.com/fjellgrunn/python-store-codec@8a1b1aef788d1c1feeb5e18a62d392ee719eb62b
+fjell-lib-mongodb @ git+https://github.com/fjellgrunn/python-lib-mongodb@18330d1c7edcd58ba718f96b8cda55d97447c3c2
+pytest>=8,<10
+pytest-cov>=6,<8
+ruff>=0.11,<0.19
+psycopg[binary]==3.3.11

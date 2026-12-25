@@ -1,0 +1,20 @@
+{
+  "format": "fjell.selection/1",
+  "component": "example-crossing",
+  "repository": "fjellgrunn/example-crossing",
+  "language": "python",
+  "version": "0.1.0",
+  "distribution": "source",
+  "question": "Can I verify an actual PostgreSQL to MongoDB transfer without losing an owner or changing the answer?",
+  "why": "Start with a composite foreign key, replay a partial document copy and rebuild every row. Check a deliberately wrong reference that still satisfies all database constraints.",
+  "constraints": "Uses a closed synthetic fixture with one writer, isolated temporary databases and a domain-specific SQL mapping. A PostgreSQL savepoint cannot undo a MongoDB write.",
+  "verify": [
+    "python -m pip install --upgrade pip",
+    "python -m pip install -r requirements.txt",
+    "./lab.sh check",
+    "./lab.sh json"
+  ],
+  "example": "crossing.py",
+  "playbook": "docs/playbooks.md",
+  "expected": "All 27 Items agree. A correct join returns six appearances and the incomplete one returns twelve. The bad import rolls back to zero rows. The home team wins 2–1."
+}

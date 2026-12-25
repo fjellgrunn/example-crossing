@@ -1,0 +1,245 @@
+{
+  "copy": {
+    "beforeStop": 5,
+    "createdOnRetry": 22,
+    "matchedOnRetry": 5
+  },
+  "counts": {
+    "appearance": 6,
+    "match": 1,
+    "player": 8,
+    "registration": 8,
+    "season": 2,
+    "team": 2
+  },
+  "digests": {
+    "mongo": "6626157b4536934ebc0d2b6091450768c7ee16ba2b5a0af2e59fffd44e0c3403",
+    "original": "6626157b4536934ebc0d2b6091450768c7ee16ba2b5a0af2e59fffd44e0c3403",
+    "postgres": "6626157b4536934ebc0d2b6091450768c7ee16ba2b5a0af2e59fffd44e0c3403",
+    "restored": "6626157b4536934ebc0d2b6091450768c7ee16ba2b5a0af2e59fffd44e0c3403"
+  },
+  "format": "fjell.crossing/1",
+  "matches": [
+    {
+      "appearance_no": 0,
+      "club": "harbor",
+      "goals": 1,
+      "name": "Mina Solberg",
+      "registration_no": 0,
+      "shirt": 7
+    },
+    {
+      "appearance_no": 1,
+      "club": "harbor",
+      "goals": 0,
+      "name": "Jon Dahl",
+      "registration_no": 1,
+      "shirt": 1
+    },
+    {
+      "appearance_no": 2,
+      "club": "harbor",
+      "goals": 1,
+      "name": "Liv Fosse",
+      "registration_no": 2,
+      "shirt": 9
+    },
+    {
+      "appearance_no": 3,
+      "club": "summit",
+      "goals": 1,
+      "name": "Eli Nord",
+      "registration_no": 0,
+      "shirt": 7
+    },
+    {
+      "appearance_no": 4,
+      "club": "summit",
+      "goals": 0,
+      "name": "Ola Vik",
+      "registration_no": 1,
+      "shirt": 1
+    },
+    {
+      "appearance_no": 5,
+      "club": "summit",
+      "goals": 0,
+      "name": "Ida Lund",
+      "registration_no": 2,
+      "shirt": 10
+    }
+  ],
+  "registration": {
+    "document": {
+      "_id": "fjell:s1:Cup:1:cup:[\"registration\",0,[\"season\",\"2026\"],[\"team\",\"harbor\"]]",
+      "item": {
+        "end": null,
+        "events": {
+          "created": {
+            "at": "2026-04-01T09:00:00.000Z"
+          },
+          "deleted": {
+            "at": null
+          },
+          "updated": {
+            "at": "2026-04-01T09:00:00.000Z"
+          }
+        },
+        "key": {
+          "kt": "registration",
+          "loc": [
+            {
+              "kt": "season",
+              "lk": "2026"
+            },
+            {
+              "kt": "team",
+              "lk": "harbor"
+            }
+          ],
+          "pk": 0
+        },
+        "position": "Forward",
+        "refs": {
+          "player": {
+            "key": {
+              "kt": "player",
+              "pk": "p7"
+            }
+          }
+        },
+        "shirt": 7,
+        "start": "2026-04-01T09:00:00.000Z"
+      },
+      "kind": "registration",
+      "owner": "[\"season\",\"2026\",[\"team\",\"harbor\"]]",
+      "space": "fjell:s1:Cup:1:cup",
+      "token": "[\"registration\",0,[\"season\",\"2026\"],[\"team\",\"harbor\"]]"
+    },
+    "sql": {
+      "club": "harbor",
+      "ends": null,
+      "events": {
+        "created": {
+          "at": "2026-04-01T09:00:00.000Z"
+        },
+        "deleted": {
+          "at": null
+        },
+        "updated": {
+          "at": "2026-04-01T09:00:00.000Z"
+        }
+      },
+      "player": "p7",
+      "position": "Forward",
+      "registration_no": 0,
+      "season": "2026",
+      "shirt": 7,
+      "starts": "2026-04-01T09:00:00.000Z"
+    }
+  },
+  "rejected": {
+    "after": "Eli Nord",
+    "before": "Mina Solberg",
+    "rows": 27,
+    "rowsAfterRollback": 0
+  },
+  "shortJoin": [
+    {
+      "appearance_no": 0,
+      "club": "harbor",
+      "goals": 1,
+      "name": "Mina Solberg",
+      "registration_no": 0,
+      "shirt": 7
+    },
+    {
+      "appearance_no": 0,
+      "club": "summit",
+      "goals": 1,
+      "name": "Eli Nord",
+      "registration_no": 0,
+      "shirt": 7
+    },
+    {
+      "appearance_no": 1,
+      "club": "harbor",
+      "goals": 0,
+      "name": "Jon Dahl",
+      "registration_no": 1,
+      "shirt": 1
+    },
+    {
+      "appearance_no": 1,
+      "club": "summit",
+      "goals": 0,
+      "name": "Ola Vik",
+      "registration_no": 1,
+      "shirt": 1
+    },
+    {
+      "appearance_no": 2,
+      "club": "harbor",
+      "goals": 1,
+      "name": "Liv Fosse",
+      "registration_no": 2,
+      "shirt": 9
+    },
+    {
+      "appearance_no": 2,
+      "club": "summit",
+      "goals": 1,
+      "name": "Ida Lund",
+      "registration_no": 2,
+      "shirt": 9
+    },
+    {
+      "appearance_no": 3,
+      "club": "harbor",
+      "goals": 1,
+      "name": "Mina Solberg",
+      "registration_no": 0,
+      "shirt": 7
+    },
+    {
+      "appearance_no": 3,
+      "club": "summit",
+      "goals": 1,
+      "name": "Eli Nord",
+      "registration_no": 0,
+      "shirt": 7
+    },
+    {
+      "appearance_no": 4,
+      "club": "harbor",
+      "goals": 0,
+      "name": "Jon Dahl",
+      "registration_no": 1,
+      "shirt": 1
+    },
+    {
+      "appearance_no": 4,
+      "club": "summit",
+      "goals": 0,
+      "name": "Ola Vik",
+      "registration_no": 1,
+      "shirt": 1
+    },
+    {
+      "appearance_no": 5,
+      "club": "harbor",
+      "goals": 0,
+      "name": "Liv Fosse",
+      "registration_no": 2,
+      "shirt": 10
+    },
+    {
+      "appearance_no": 5,
+      "club": "summit",
+      "goals": 0,
+      "name": "Ida Lund",
+      "registration_no": 2,
+      "shirt": 10
+    }
+  ]
+}
