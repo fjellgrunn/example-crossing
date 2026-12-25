@@ -1,0 +1,62 @@
+{
+  "format": "fjell.agent/1",
+  "id": "example-crossing",
+  "title": "SQL and document comparison",
+  "role": "example-crossing",
+  "language": "general",
+  "distribution": {
+    "name": "example-crossing",
+    "channel": "example",
+    "version": null,
+    "entry": "AGENTS.md"
+  },
+  "decision": {
+    "when": "Moving between SQL and document representations can keep every row and still change the meaning of a join. Test both storage and answers.",
+    "skip": "A single authoritative table without import or reporting consumers may only require a constraint.",
+    "boundary": "The lab controls disposable local services. It supplies no credentials, cutover plan or authorization for a live transfer."
+  },
+  "integration": {
+    "surface": [
+      "crossing.py",
+      "report.sql",
+      "short-join.sql"
+    ],
+    "approach": "Use the SQL reports and the independently decoded document projection. The short join is a deliberate counterexample. Run the service lab only on a disposable local host.",
+    "discovery": "Start at the root of the checked-out project. Match its revision to the consuming lockfile or the example's edition."
+  },
+  "exercise": {
+    "task": "Use the isolated lab to compare canonical records and query results independently, including an interrupted move and a retry.",
+    "accept": "Both answers match when keys and relationship rules are preserved. A matching retry adds no duplicate.",
+    "reject": "Change the mapping or join in a temporary fixture. A wrong owner must fail even when counts and amount totals agree.",
+    "report": "Report source and destination counts, the first changed answer and the recovery observation."
+  },
+  "evidence": {
+    "repository": "https://github.com/fjellgrunn/example-crossing",
+    "revision": "1c582780956f10150c80ed210606f425bb8afe2b",
+    "referenceVersion": null,
+    "path": "tests/test_crossing.py",
+    "sha256": "2d1cb26e9094a7564a6484214f13dd13029123e6f9584560ff12f75c7dd12d11",
+    "url": "https://github.com/fjellgrunn/example-crossing/blob/1c582780956f10150c80ed210606f425bb8afe2b/tests/test_crossing.py",
+    "requirements": "Read lab.sh first. This starts and removes disposable services. Run only with explicit permission on an isolated Docker host.",
+    "sourceCommands": [
+      "./lab.sh check"
+    ]
+  },
+  "related": [
+    "bridge",
+    "contracts",
+    "lib-mongodb"
+  ],
+  "reading": {
+    "integration": "agent/use.md",
+    "test": "agent/verify.md",
+    "workflow": "agent/SKILL.md",
+    "api": "agent/api.md"
+  },
+  "permissions": {
+    "instructions": "advisory",
+    "externalWrites": false,
+    "productionData": false,
+    "exampleData": "synthetic"
+  }
+}
